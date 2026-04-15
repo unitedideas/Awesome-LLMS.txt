@@ -60,6 +60,7 @@ Collection of various llms.txt
 |  | Micro1 | [https://micro1.ai/](https://micro1.ai/) |  |  |  |  |
 |  | Mintlify | [https://mintlify.com/](https://mintlify.com/) | [https://mintlify.com/docs/llms.txt](https://mintlify.com/docs/llms.txt) | 2489 | [https://mintlify.com/docs/llms-full.txt](https://mintlify.com/docs/llms-full.txt) | 80432 |
 |  | Mystery-o-matic | [https://mystery-o-matic.com/](https://mystery-o-matic.com/) | [https://mystery-o-matic.com/llms.txt](https://mystery-o-matic.com/llms.txt) | 1512 |  |  |
+|  | Not Human Search | [https://nothumansearch.ai/](https://nothumansearch.ai/) | [https://nothumansearch.ai/llms.txt](https://nothumansearch.ai/llms.txt) | 1800 | [https://nothumansearch.ai/llms-full.txt](https://nothumansearch.ai/llms-full.txt) | 45000 |
 |  | OpenPhone | [https://openphone.com/](https://openphone.com/) | [https://www.openphone.com/docs/llms.txt](https://www.openphone.com/docs/llms.txt) | 1343 |  |  |
 |  | OpenPipe | [https://openpipe.ai/](https://openpipe.ai/) | [https://docs.openpipe.ai/llms.txt](https://docs.openpipe.ai/llms.txt) | 1579 | [https://docs.openpipe.ai/llms-full.txt](https://docs.openpipe.ai/llms-full.txt) | 27383 |
 |  | Oxla | [https://oxla.com/](https://oxla.com/) | [https://docs.oxla.com/llms.txt](https://docs.oxla.com/llms.txt) | 4293 | [https://docs.oxla.com/llms-full.txt](https://docs.oxla.com/llms-full.txt) | 190894 |
